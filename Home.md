@@ -1,0 +1,2 @@
+<h1>Introduction To Software</span></h1>
+<p>Software is a tool designed to empower you and your team to make new and innovative games as well as prototype ideas in the fastest and most intuitive way possible across multiple target platforms.</p>
